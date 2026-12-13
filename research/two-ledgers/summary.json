@@ -1,0 +1,78 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "conditions": {
+    "none": {
+      "credit": 56.0,
+      "exact": 24,
+      "none": 247,
+      "many": 1,
+      "off": 113,
+      "denominator": 384,
+      "initial_top": 67.0,
+      "A_top": 27.0,
+      "B_top": 29.0,
+      "training_accuracy": 1.0,
+      "path_hits": 0,
+      "possible": 720,
+      "forced": 0,
+      "correct_uniform": 1.0
+    },
+    "three": {
+      "credit": 231.0,
+      "exact": 175,
+      "none": 156,
+      "many": 7,
+      "off": 53,
+      "denominator": 384,
+      "initial_top": 67.0,
+      "A_top": 120.0,
+      "B_top": 111.0,
+      "training_accuracy": 1.0,
+      "path_hits": 3,
+      "possible": 6,
+      "forced": 3,
+      "correct_uniform": 4.0
+    },
+    "five": {
+      "credit": 245.0,
+      "exact": 173,
+      "none": 171,
+      "many": 6,
+      "off": 40,
+      "denominator": 384,
+      "initial_top": 67.0,
+      "A_top": 124.0,
+      "B_top": 121.0,
+      "training_accuracy": 1.0,
+      "path_hits": 5,
+      "possible": 1,
+      "forced": 6,
+      "correct_uniform": 6.0
+    },
+    "six": {
+      "credit": 261.0,
+      "exact": 162,
+      "none": 189,
+      "many": 4,
+      "off": 33,
+      "denominator": 384,
+      "initial_top": 67.0,
+      "A_top": 131.0,
+      "B_top": 130.0,
+      "training_accuracy": 1.0,
+      "path_hits": 6,
+      "possible": 1,
+      "forced": 6,
+      "correct_uniform": 6.0
+    }
+  },
+  "paired": {
+    "mean": 0.078125,
+    "min": -0.16666666666666666,
+    "max": 0.4166666666666667,
+    "wins": 17,
+    "ties": 8,
+    "losses": 7
+  }
+}
