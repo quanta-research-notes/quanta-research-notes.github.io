@@ -1,0 +1,77 @@
+/* Type and the small listening scores for this essay only. */
+:root {
+  --serif: Georgia, "Times New Roman", "Yu Mincho", YuMincho, "Hiragino Mincho ProN", "Noto Serif CJK JP", "Noto Serif JP", serif;
+  --blue: #224a98;
+  --quiet: #535d62;
+}
+:lang(ja) { line-break: strict }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px }
+html { scroll-padding-top: 7rem }
+.lang-switch { color: var(--quiet) }
+.listen { max-width: 42rem; padding: clamp(2.5rem, 7vw, 5.8rem) 0 2rem }
+.listen :is(.kicker,.meta) { color: var(--quiet); line-height: 1.9 }
+.titles { border-bottom: 1px solid var(--line); padding-bottom: 2rem; margin-bottom: 2.65rem }
+.titles .kicker { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem }
+.titles .kicker a { text-decoration: underline; text-underline-offset: .24em }
+.titles h1 { font: 500 clamp(2.8rem, 7vw, 4.65rem)/1.07 var(--serif); letter-spacing: -.04em; margin: .45em 0 .4em; text-wrap: balance }
+.titles h1:lang(ja) { font-size: clamp(1.45rem, 6.65vw, 3.26rem); line-height: 1.48; letter-spacing: .01em; font-weight: 600 }
+.titles h1 span { display: inline-block }
+.titles .by { display: flex; align-items: center; gap: 1rem; justify-content: space-between; font-size: .87rem }
+.by svg { width: min(42%, 11rem); height: auto; color: var(--blue) }
+.prose { font-family: var(--serif); font-size: clamp(1.18rem, 2.4vw, 1.36rem); line-height: 1.68; overflow-wrap: anywhere }
+.prose:lang(ja) { font-size: clamp(1.04rem, 2vw, 1.17rem); line-height: 2.08; letter-spacing: .025em }
+.prose p { margin: 1.18em 0; text-wrap: pretty }
+.prose .beat { color: #173966; font-size: 1.2em; margin: 1.4em 0; line-height: 1.65 }
+.prose .question, .prose .closing { font-size: 1.22em; line-height: 1.65; margin: 1.8em 0; text-wrap: balance }
+.prose blockquote { margin: 1.8em 0; padding: 0 0 0 1.1em; border-left: 2px solid var(--blue) }
+.prose hr { margin: 3.3em auto; width: 4.8rem; height: .4rem; border: 0; background: radial-gradient(circle, var(--blue) 2px, transparent 2.7px) center/33.3333% 100% }
+figure { margin: 2.2em 0 2.9em; padding: 1.35rem 0 0; border-top: 1px solid #a6b2ca; font: 1rem/1.65 system-ui, sans-serif; letter-spacing: normal; font-variant-numeric: tabular-nums }
+figcaption { font-size: .89rem; color: var(--quiet); margin-bottom: 1.1rem }
+figcaption b { color: var(--blue); display: block; margin: 0 0 .3rem; font-size: 1rem }
+.take { border-top: 1px solid var(--line) }
+.take:last-of-type { border-bottom: 1px solid var(--line) }
+.take button { display: grid; grid-template-columns: 2.4rem 6.2rem minmax(0, 1fr) 3.4rem; width: 100%; gap: 1rem; color: var(--ink); border: 0; border-radius: 0; align-items: center; text-align: left; background: none; padding: .92rem .3rem; font: inherit; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent }
+.take button[hidden], .take audio[hidden], .take .fallback[hidden] { display: none }
+.take button:focus-visible { outline-offset: 0 }
+.take button:hover, .take button.is-on { background: #e8edf4 }
+.disc { width: 100%; aspect-ratio: 1; display: grid; place-items: center; border: 1px solid var(--blue); border-radius: 50%; color: var(--blue) }
+.disc svg { width: 42%; height: auto; fill: currentColor }
+.is-on .disc, button:hover .disc { color: white; background-color: var(--blue) }
+.disc rect, .is-on .disc path { display: none }
+.is-on .disc rect { display: block }
+.take .label { font-weight: 600; font-size: .97rem; color: var(--blue) }
+.take .duration { font-family: ui-monospace, monospace; font-size: .78rem; color: var(--quiet); text-align: right }
+.trace { display: block; width: 100%; height: 2.8rem; color: #7185a7 }
+.trace .cursor { opacity: 0; fill: var(--accent) }
+.is-on .trace .cursor { opacity: 1 }
+.fallback { display: block; font-size: .9rem; padding: .65rem 0; color: var(--blue); text-decoration: underline; width: fit-content; text-underline-offset: .2em }
+.take audio { max-width: 100%; margin: .25rem 0 .8rem }
+.notice { font-size: .9rem; color: #783522 }
+.notice:empty { display: none }
+.notes { border-top: 1px solid var(--line); margin-top: 4rem; padding: 1.25rem 0 0; color: var(--quiet); font-size: .9rem; line-height: 1.85; overflow-wrap: anywhere }
+.notes summary { cursor: pointer; padding: .35rem 0; color: var(--blue) }
+.notes p { margin: .85rem 0 }
+.notes a,.footer a { color: var(--blue); text-decoration: underline; text-underline-offset: .2em }
+.footer .wrap { max-width: 42rem }
+@media(max-width: 36rem) {
+  .topbar { position: static }
+  .nav { gap: .85rem }
+  .titles { margin-bottom: 2.2rem; padding-bottom: 1.45rem }
+  .take button { grid-template-columns: 2.15rem 5rem minmax(0, 1fr) 2.6rem; gap: .5rem; padding: .8rem .08rem }
+  .take .label { font-size: .86rem }
+  .take .duration { font-size: .7rem }
+  .trace { height: 2rem }
+  .prose hr { margin: 2.8em auto }
+}
+@media(prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
+  .trace .cursor { display: none }
+  .is-on .trace { color: var(--accent) }
+}
+@media print {
+  .topbar, .footer, .disc, .notice, .take audio { display: none }
+  .listen { padding: 0; max-width: none }
+  figure, blockquote { break-inside: avoid }
+  .take button { grid-template-columns: 7rem 1fr 4rem }
+  .prose, .prose:lang(ja) { font-size: 11pt }
+}
