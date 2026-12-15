@@ -1,0 +1,107 @@
+:root{--letter-blue:#264f9a;--letter-cedar:#905129;--letter-grey:#505d56;--serif:"Yu Mincho",YuMincho,"Hiragino Mincho ProN","Noto Serif CJK JP","Noto Serif JP","MS PMincho",serif;--numeral:ui-monospace,SFMono-Regular,Consolas,monospace}
+html{scroll-behavior:auto;scroll-padding-top:96px}
+body{line-break:strict}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--letter-blue);outline-offset:5px}
+.skip{position:absolute;left:10px;top:-9em;padding:.6em 1em;background:white;z-index:20}
+.skip:focus{top:10px}
+.correspondence{--max:996px;padding-bottom:72px}
+.mast{padding:clamp(44px,6.4vw,85px) 0 44px;border-bottom:1px solid #acb5af}
+.folio,.authors,.line-title,.letter h2 a,.notes h2{display:flex;align-items:center}
+.folio{gap:1.2em;color:var(--letter-grey);font-size:.83rem;letter-spacing:.06em}
+.folio span{border-left:1px solid #acb5af;padding-left:1.2em}
+.folio time{margin-left:auto;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.line-title{margin:26px 0 22px;justify-content:space-between;gap:24px}
+.line-title h1{font-family:var(--serif);font-size:clamp(2.25rem,5.4vw,3.85rem);line-height:1.4;letter-spacing:.025em;margin:0;font-weight:600}
+.post{color:var(--letter-blue);width:clamp(138px,19%,210px);height:auto;flex-shrink:0}
+.authors{gap:1em;margin:0;font-size:1.1rem;font-weight:600;letter-spacing:.03em}
+.authors span{font-size:.82rem;color:var(--letter-grey);font-weight:400}
+.authors a:first-child{color:var(--letter-cedar)}
+.authors a:last-child{color:var(--letter-blue)}
+.authors a:hover,.guide a:hover,.letter h2 a:hover,.folio a:hover{text-decoration:underline;text-underline-offset:.35em}
+.paper{display:grid;grid-template-columns:170px minmax(0,690px);gap:clamp(48px,8vw,100px);align-items:start}
+.guide{padding:44px 0 24px;position:sticky;top:65px;line-height:1.5}
+.index-name{font-size:.79rem;letter-spacing:.15em;font-weight:650;color:var(--letter-grey);margin:0 0 .95em}
+.jumps a{display:flex;gap:.75rem;padding:.6rem 0;align-items:baseline;min-height:43px}
+.jumps a:nth-child(odd),.t h2{color:var(--letter-cedar)}
+.jumps a:nth-child(even),.q h2{color:var(--letter-blue)}
+.jumps span{font: .8rem var(--numeral);color:var(--letter-grey);padding-right:.45rem}
+.jumps b{width:1.12em;text-align:center}
+.jumps i{white-space:pre;font-style:normal;font-size:.91rem;color:#424c47}
+.meta-jumps{border-top:1px solid var(--line);margin-top:16px;padding-top:14px;font-size:.81rem;display:flex;flex-wrap:wrap;gap:20px;color:var(--letter-grey)}
+.meta-jumps a{padding:.28em 0}
+.mail{min-width:0}
+.letter{padding:46px 0 60px;border-bottom:1px solid #b9c1ba}
+.letter h2,.notes h2{font-family:inherit;line-height:1.45;font-size:.97rem;margin:0 0 2.15rem;letter-spacing:.1em;font-weight:650}
+.letter h2 a{gap:1em;width:max-content}
+.letter h2 span{font:1rem var(--numeral)}
+.letter h2 span:after{content:"";display:inline-block;vertical-align:middle;margin-left:1em;width:35px;height:1px;background:currentColor}
+.words{font:1.075rem/2.04 var(--serif);letter-spacing:.022em;overflow-wrap:anywhere}
+.words p{margin:0 0 1.25em}
+.words p:last-child{margin-bottom:0}
+.words .stamp{font: .845rem/2 system-ui,sans-serif;white-space:normal;text-align:right;color:var(--letter-grey);margin:-1rem 0 2rem}
+.words .dear{font-weight:600}
+.words .sign{text-align:right;margin-right:1.6em}
+.words .pause{text-align:center;color:var(--letter-grey);margin:2.3em auto;font-size:.85em}
+.words blockquote{margin:1.7em 0;padding:.15em 0 .15em 1.35em;border-left:2px solid var(--letter-blue);color:#344249}
+.enclosure{margin-top:2em;border-block:1px solid #c9cec9;padding:1.05em 0}
+.enclosure summary{cursor:pointer;color:var(--letter-blue);font:600 .95rem/1.8 system-ui,sans-serif}
+.enclosure summary small{display:block;font-weight:400;color:var(--letter-grey);margin:.28em 0 0 1.42em}
+.enclosure[open] summary{margin-bottom:2em}
+.insert .enclosure-title{font-size:1.55em;font-weight:600}
+.insert .sub{font-size:1.04rem;font-weight:bold}
+.insert a,.notes a{color:var(--letter-blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+.insert a{font: .82rem/1.6 var(--numeral);letter-spacing:0}
+.notes{padding-top:46px;font-size:.95rem;line-height:1.92;color:#344139}
+.notes h2{font-size:1.45rem;gap:1.4em;color:var(--ink)}
+.notes h2 span{font-weight:400;letter-spacing:0;font-size:.86rem}
+.notes h3{margin:1.9rem 0 .28em;font-size:1rem;color:var(--ink)}
+.notes p{margin:0}
+.notes ul{margin:.6em 0 0;padding-left:1.35em}
+.notes li{margin:.55em 0}
+@media(max-width:850px){
+ .topbar{position:static}
+ html{scroll-padding-top:20px}
+ .paper{display:block;max-width:680px;margin:auto}
+ .guide{position:static;padding:20px 0 13px;border-bottom:1px solid var(--line)}
+ .jumps{display:grid;grid-template-columns:repeat(6,1fr);gap:0}
+ .jumps a{display:flex;justify-content:center;gap:4px;align-items:center;padding:.4rem 0;font-size:.93rem}
+ .jumps i,.index-name{display:none}
+ .jumps span{font-size:.73rem;padding:0}
+ .meta-jumps{margin-top:3px;border:0;padding-top:2px;justify-content:flex-end}
+ .mast{padding-bottom:28px}
+ .letter{padding:34px 0 42px}
+ .letter h2{margin-bottom:1.55rem}
+ .line-title h1{font-size:clamp(1.8rem,6.35vw,3rem)}
+ .post{width:19%}
+}
+@media(max-width:620px){
+ .nav{display:block;min-height:0}
+ .nav .brand{display:inline-block;margin-bottom:8px}
+ .nav .links{justify-content:space-between;gap:4px;font-size:clamp(.68rem,3.22vw,.82rem)}
+ .nav .links a{padding:.22em 0}
+ .mast{position:relative;padding:32px 0 24px}
+ .post{position:absolute;right:0;bottom:22px;width:clamp(80px,25%,125px)}
+ .line-title{margin:18px 0}
+ .line-title h1{font-size:clamp(1.4rem,7.95vw,2.75rem);letter-spacing:0}
+ .authors{font-size:.98rem;gap:.8em}
+ .folio{font-size:.73rem;gap:.7em;letter-spacing:0}
+ .folio span{padding-left:.7em}
+ .folio time{letter-spacing:0}
+ .words{font-size:1.025rem;line-height:1.98}
+ .guide{padding:10px 0}
+ .words .stamp{margin:-.6em 0 1.5em}
+ .enclosure summary{font-size:.86rem}
+ .words blockquote{padding-left:1em;margin-right:0}
+}
+@media(max-width:355px){.post{display:none}.folio{flex-wrap:wrap}.jumps{grid-template-columns:repeat(3,1fr)}}
+@media print{
+ body{background:white;color:black}
+ .topbar,.guide,.post,.skip,.footer{display:none}
+ .mast,.letter,.notes{padding:1em 0}
+ .correspondence{width:auto;max-width:none}
+ .paper{display:block}
+ .words{font-size:11.5pt;line-height:1.8}
+ .words p{orphans:3;widows:3}
+ h1,h2,h3,.dear,.stamp{break-after:avoid}
+ a{color:inherit}
+}
